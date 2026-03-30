@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form 1</title>
+</head>
+<body>
+
+<form>
+    <input type="text" placeholder="Name"><br><br>
+    <input type="email" placeholder="Email">
+</form>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form 1</title>
+</head>
+<body>
+
+<form>
+    <input type="text" placeholder="Name"><br><br>
+    <input type="email" placeholder="Email">
+</form>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form 3</title>
+</head>
+<body>
+
+<form style="width:300px;">
+    <input type="text" placeholder="First name" style="width:48%;"><br><br>
+    <input type="text" placeholder="Last name" style="width:48%;"><br><br>
+    <input type="email" placeholder="Email" style="width:100%;"><br><br>
+
+    <button style="width:100%; background:blue; color:white; padding:10px;">
+        Dizimnen ótiw
+    </button>
+</form>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search</title>
+</head>
+<body>
+
+<form>
+    <input type="text" placeholder="Search" style="padding:10px; width:250px;">
+    <button>🔍</button>
+</form>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Required Form</title>
+</head>
+<body>
+
+<form>
+    <input type="text" placeholder="Name" required>
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gender</title>
+</head>
+<body>
+
+<form>
+    <input type="radio" name="gender" required> Erkek<br>
+    <input type="radio" name="gender"> Hayal<br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
